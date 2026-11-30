@@ -1,2 +1,5 @@
-# prithivi
-Digital visiting card — Prithivi [cb:3c4c2f2e-229b-4f5d-94ea-200c2d05d38a]
+# Prithivi — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/prithivi/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
